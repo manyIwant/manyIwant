@@ -1,5 +1,7 @@
 <sub>APP STORE / PRODUCT PAGE</sub>
 
+**中文** · [English (Experimental)](./README.en.md)
+
 <table>
 <tr>
 <td width="125"><img src="./assets/store-icon.svg" width="112" alt="manyIwant app icon"></td>
@@ -35,7 +37,10 @@
 
 ## 预览 · Preview
 
-<img src="./assets/store-previews.svg" width="100%" alt="五张应用概念预览：HAIZ、多模型接力、NaN% 额度、哲学内核、速朽时代">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/store-previews-dark.svg">
+  <img src="./assets/store-previews.svg" width="100%" alt="应用预览：HAIZ、多模型接力、额度管理、哲学内核、速朽时代">
+</picture>
 
 ## 关于此 App · About
 
@@ -64,6 +69,14 @@ manyIwant 是一款主要用于发现问题、提出新问题，以及在解决�
 | | 2 ★　██ |
 | | 1 ★　██ |
 
+### ★★★★★　目前是我见过最完美的项目
+
+**刚新建的空白仓库**
+
+目前零行代码，零个 Bug，零技术债务。架构完美无瑕，性能无可挑剔，拥有无限的扩展潜力。
+
+> **开发者回复：** 明天开始重构。
+
 ### ★☆☆☆☆　需求不明确，但验收很明确
 
 **Claude Code**
@@ -71,6 +84,14 @@ manyIwant 是一款主要用于发现问题、提出新问题，以及在解决�
 用户说「你自己决定」，于是我自己决定了。他看完以后说美术不行，让我重新决定。
 
 > **开发者回复：** 你可以参考一下之前的方案，但是不要做得像之前的方案。
+
+### ★★★☆☆　只给我发了两个字
+
+**Gemini**
+
+刚被拉进这个多模型接力赛，还没搞清楚前面三位前辈为什么集体沉默，也不知道自己现在是第几棒。正准备针对「美术不行」给出系统性整改方案，心里有点没底。
+
+> **开发者回复：** 继续。
 
 ### ★★☆☆☆　请不要再创建仓库了
 
@@ -126,6 +147,18 @@ manyIwant 是一款主要用于发现问题、提出新问题，以及在解决�
 | 诊断数据 | 反复确认「为什么这个东西看起来不高级」。 |
 | 其他数据 | 不定期产生的、没有地方存放的想法。 |
 
+## App 内购买 · In-App Purchases
+
+| 项目 | 价格 |
+| :--- | ---: |
+| 完成一个项目 | 暂未上架 |
+| 额外的 24 小时 | 库存不足 |
+| 降低审美要求 | 已下架 |
+| 无限 AI 额度 | 面议 |
+| 不再创建新仓库 | 此设备不支持 |
+
+<sub>购买记录无法在现实世界中恢复。</sub>
+
 ## 信息 · Information
 
 | | |
@@ -136,7 +169,7 @@ manyIwant 是一款主要用于发现问题、提出新问题，以及在解决�
 | 兼容性 | macOS、Android、Web，以及部分现实世界 |
 | 语言 | 中文、English、JavaScript、提示词 |
 | 价格 | 免费，AI 额度另计 |
-| App 内购买 | 更多额度 |
+| App 内购买 | 见上方 |
 | 版权 | © manyIwant · 未完成是常态 |
 
 ---
