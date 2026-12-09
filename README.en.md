@@ -63,11 +63,11 @@ The app has no fixed product category. It switches between digital campuses, ope
 
 | **4.2** / 5 | Rating distribution |
 | :---: | :--- |
-| 821 ratings | 5 ★　████████████ |
+| 821 ratings | 5 ★　██████████████ |
 | ★★★★☆ | 4 ★　██████ |
 | | 3 ★　███ |
-| | 2 ★　██ |
-| | 1 ★　██ |
+| | 2 ★　█ |
+| | 1 ★　█ |
 
 ### ★★★★★　The most perfect project I've ever seen
 
