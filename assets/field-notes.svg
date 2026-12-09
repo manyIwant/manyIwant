@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 360" width="1040" height="360" role="img" aria-label="Things I want to exist.">
+<defs>
+  <radialGradient id="sea" cx=".82" cy=".45" r=".78"><stop stop-color="#253e46"/><stop offset="1" stop-color="#101c26"/></radialGradient>
+  <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6bd90"/><stop offset=".58" stop-color="#af8263"/><stop offset="1" stop-color="#765445"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d2d7d3" stroke-opacity=".055" stroke-width="1"/></pattern>
+  <clipPath id="edge"><rect width="1040" height="360" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1040" height="360" fill="url(#sea)"/>
+<rect width="1040" height="360" fill="url(#grid)"/>
+<path d="M620 -30V390M580 0V360" fill="none" stroke="#c2bfb3" stroke-opacity=".16"/>
+<g fill="none" stroke="#b3c1bd" stroke-width=".7" opacity=".40">
+<path d="M630 172c-11-70 43-129 122-141s157 24 193 93 6 156-63 184-158 6-212-49-44-91-40-87Z"/>
+<path d="M648 170c-11-61 36-114 107-126s139 24 171 85 6 137-56 163-138 5-185-44-39-79-37-78Z"/>
+<path d="M664 169c-9-53 32-100 95-110s122 22 149 76 6 119-48 141-122 5-163-37-34-70-33-70Z"/>
+<path d="M680 168c-8-45 28-85 82-94s105 20 128 66 6 101-41 120-105 5-140-32-29-60-29-60Z"/>
+<path d="M696 168c-7-38 23-70 70-79s88 18 107 56 4 84-35 100-86 4-117-27-25-50-25-50Z"/>
+<path d="M712 167c-5-29 17-55 56-62s71 15 86 45 3 67-29 80-69 3-94-22-19-41-19-41Z"/>
+<path d="M728 167c-4-23 13-42 43-47s54 11 65 35 2 50-23 59-51 2-70-16-15-31-15-31Z"/>
+<path d="M744 168c-3-14 9-28 30-31s37 8 44 24 1 33-15 39-34 1-47-11-12-21-12-21Z"/>
+</g>
+<g fill="none" stroke="url(#copper)" stroke-width="1.4">
+<ellipse cx="791" cy="175" rx="175" ry="62" transform="rotate(-31 791 175)" opacity=".9"/>
+<ellipse cx="791" cy="175" rx="175" ry="62" transform="rotate(31 791 175)" opacity=".42"/>
+<circle cx="791" cy="175" r="4" fill="#d5b18b" stroke="none"/>
+<circle cx="907" cy="82" r="4" fill="#d5b18b" stroke="none"/>
+</g>
+<g fill="#9fb0b4" font-family="monospace" font-size="10" letter-spacing="2"><text x="660" y="29">FIG. 01 / A WORLD IN PROGRESS</text><text x="660" y="337">IMAGINE · BUILD · REPEAT</text></g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="55" y="58" font-size="12" letter-spacing="5" fill="#ccae90">MANYIWANT / PERSONAL LABORATORY</text>
+<text x="52" y="147" font-size="56" letter-spacing="-2.5" font-weight="600" fill="#f5f0e7">Things I want</text>
+<text x="52" y="211" font-size="56" letter-spacing="-2.5" font-weight="600" fill="#f5f0e7">to exist.</text>
+<path d="M56 245H132" stroke="#c8a17f" stroke-width="2"/>
+<text x="55" y="278" font-size="15" letter-spacing="1" fill="#bdc9c9">DESIGN / CODE / WORLDS / STORIES</text>
+<text x="55" y="328" font-family="monospace" font-size="10" letter-spacing="2" fill="#819699">FIELD NOTES  —  001</text>
+</g>
+</g>
+</svg>
